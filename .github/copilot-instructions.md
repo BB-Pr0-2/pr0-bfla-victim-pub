@@ -1,0 +1,1 @@
+Always respond in English. When explaining code, focus on security aspects.
